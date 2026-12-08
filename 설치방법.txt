@@ -1,0 +1,16 @@
+Without Within 2 한글패치
+
+[설치]
+1. 이 압축 안의 "Without Within 2" 폴더를 스팀 게임 폴더의 상위 폴더에 그대로 덮어쓰기 합니다.
+   스팀 게임 폴더: D:\Program Files (x86)\Steam\steamapps\common\Without Within 2
+   (스팀 라이브러리 → 게임 우클릭 → 관리 → 로컬 파일 보기로도 열 수 있음)
+2. 게임을 켜면 바로 한국어로 시작합니다. 설정 화면에 "한국어" 버튼도 있습니다.
+
+[들어 있는 것]
+- game\korean_patch.rpy : 시작할 때 한국어로 맞추는 설정
+- game\tl\korean\ : 번역 대사(script.rpy), 화면 문구, 나눔고딕 글꼴, 한글로 다시 그린 메뉴 그림
+- game\assets\images\menu\options_*.png, game\tl\chinese_*\...\options_*.png : 설정 화면에 한국어 버튼을 넣은 그림
+
+[되돌리기]
+스팀에서 게임 우클릭 → 속성 → 설치된 파일 → "게임 파일 무결성 확인" 후
+game\korean_patch.rpy 와 game\tl\korean 폴더를 지우면 원래대로 돌아갑니다.
