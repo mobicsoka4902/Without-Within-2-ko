@@ -15,7 +15,8 @@ InvertMouse가 만든 「Without Within」의 후속작입니다. 빈티가 멜�
 - 본편 대사 전체 (Ren'Py 번역 블록 836개)
 - 메뉴·화면 문구
 - 한글로 다시 그린 메뉴 그림, 설정 화면의 "한국어" 버튼
-- 한글 글꼴: 나눔고딕
+- 한글 글꼴: 나눔고딕, 나눔고딕 ExtraBold (SIL Open Font License)
+  - `tl/korean/assets/fonts/impact.ttf`는 원래 게임의 Impact 글꼴 자리를 대신하는 **나눔고딕 ExtraBold**입니다(파일 이름만 바꿈).
 
 게임을 켜면 바로 한국어로 시작합니다. 설정 화면에서 다른 언어로 바꿀 수도 있습니다.
 
