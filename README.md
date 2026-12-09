@@ -32,7 +32,8 @@ InvertMouse가 만든 「Without Within」의 후속작입니다. 빈티가 멜�
 
 ## 설치
 
-1. [`release/WithoutWithin2_한글패치.zip`](release/WithoutWithin2_한글패치.zip)를 받습니다.
+1. [Releases](../../releases/latest)에서 `WithoutWithin2_ko_v1.0.0.zip`을 받습니다.
+   (저장소의 [`release/WithoutWithin2_ko_v1.0.0.zip`](release/WithoutWithin2_ko_v1.0.0.zip)과 같은 파일입니다.)
 2. 압축 안의 `Without Within 2` 폴더를 Steam 게임 폴더의 **상위 폴더**(`steamapps\common`)에 그대로 덮어씁니다.
    - 게임 폴더: Steam 라이브러리에서 게임 우클릭 → 관리 → 로컬 파일 보기
    - 보통 `C:\Program Files (x86)\Steam\steamapps\common\Without Within 2`
