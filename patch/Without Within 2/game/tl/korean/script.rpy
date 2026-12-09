@@ -280,7 +280,7 @@ translate korean start_e7af54c2:
 translate korean start_a9dc43ea:
 
     # "I wished he did swim and drown, or get eaten by sharks. Just ignore him, Vinty. We already got a crazy calligrapher dubstep remix (with original). This world had no need for a sequel."
-    "진짜 헤엄치다 빠져 죽든가 상어 밥이나 됐으면 좋겠다. 무시해, 빈티. 우린 이미 미친 서예가 덥스텝 리믹스(원본 포함)를 찍었잖아. 이 세상에 속편은 필요 없다."
+    "진짜 헤엄치다 빠져 죽든가 상어 밥이나 됐으면 좋겠다. 무시해, 빈티. 우린 이미 미친 서예가 덥스텝 리믹스(원본 포함)가 나와 있잖아. 이 세상에 속편은 필요 없다."
 
 # game/script.rpy:167
 translate korean start_904d5a0c:
@@ -4330,13 +4330,13 @@ translate korean start_4003c280:
 translate korean start_de0d3176:
 
     # "The lady wrapped both of her hands around mine. \"You're always welcome here. Maybe we can have a cuppa together sometime.\""
-    "아주머니가 두 손으로 내 손을 감싸 쥐었다. \"언제든 환영이야. 언제 같이 차 한잔하자.\""
+    "아주머니가 두 손으로 내 손을 감싸 쥐었다. \"언제든 환영이야. 언제 같이 커파 한잔하자.\""
 
 # game/script.rpy:2402
 translate korean start_28f386b1:
 
     # "I had no idea what a cuppa was, but I still smiled and nodded. With her hands on top of mine, I noticed this lady had a couple of chipped nails that might have broke during work."
-    "아주머니는 내 손을 감싼 채로 말했다. 자세히 보니 손톱 몇 개가 깨져 있었다. 일하다가 부러졌겠지."
+    "커파가 뭔지는 몰랐지만 그래도 웃으며 고개를 끄덕였다. 아주머니 손이 내 손을 감싸고 있어서, 손톱 몇 개가 깨져 있는 게 보였다. 일하다가 부러졌겠지."
 
 # game/script.rpy:2404
 translate korean start_d998b00d:
